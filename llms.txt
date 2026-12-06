@@ -1,0 +1,14 @@
+# book-kit
+
+> Lock-free limit order book: price-time priority, single-writer/multi-reader snapshots, zero-allocation hot path, loom-verified. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [book-kit](https://docs.rs/book-kit): v0.1.1, Lock-free limit order book: price-time priority, single-writer/multi-reader snapshots, zero-allocation hot path, loom-verified
+
+## Docs
+
+- [book-kit site](https://book-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/book-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
