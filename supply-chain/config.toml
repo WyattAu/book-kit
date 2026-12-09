@@ -84,10 +84,6 @@ criteria = "safe-to-run"
 version = "1.1.1"
 criteria = "safe-to-run"
 
-[[exemptions.cpufeatures]]
-version = "0.3.1"
-criteria = "safe-to-run"
-
 [[exemptions.criterion]]
 version = "0.8.2"
 criteria = "safe-to-run"
@@ -242,10 +238,6 @@ criteria = "safe-to-run"
 
 [[exemptions.rand_core]]
 version = "0.10.1"
-criteria = "safe-to-run"
-
-[[exemptions.rand_xorshift]]
-version = "0.5.0"
 criteria = "safe-to-run"
 
 [[exemptions.rayon]]
