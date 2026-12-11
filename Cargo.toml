@@ -36,6 +36,12 @@ loom = ["dep:loom"]
 name = "book_bench"
 harness = false
 
+# T3 matching-engine benches (MS-2/MS-5): add/cancel/match at 100 and 1000
+# resting orders, deterministic arithmetic fixtures.
+[[bench]]
+name = "matching"
+harness = false
+
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(loom)'] }
 
