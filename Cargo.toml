@@ -17,6 +17,7 @@ loom = { version = "0.7", optional = true }
 [dev-dependencies]
 proptest = "1"
 criterion = "0.8"
+iai-callgrind = "0.16"
 
 [features]
 default = ["alloc"]
@@ -40,6 +41,11 @@ harness = false
 # resting orders, deterministic arithmetic fixtures.
 [[bench]]
 name = "matching"
+harness = false
+
+# MS-5 instruction-count gate for the match hot path (iai-callgrind).
+[[bench]]
+name = "iai"
 harness = false
 
 [lints.rust]
