@@ -1,0 +1,10 @@
+# book-kit
+
+> [![Estate integration](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml/badge.svg)](https://github.com/WyattAu/estate-integration/actions/workflows/ci.yml)
+
+- [CHANGELOG.md](CHANGELOG.md)
+- [COVERAGE.md](COVERAGE.md)
+- [ORDERING.md](ORDERING.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [SECURITY.md](SECURITY.md)
+- [config.toml](supply-chain/config.toml)

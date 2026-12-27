@@ -149,3 +149,14 @@ Every `REQ-BOOK-NNN` maps to ≥ 1 named test (spec §Traceability matrix):
 ## License
 
 MIT OR Apache-2.0. See [SECURITY.md](SECURITY.md) for reporting policy.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Scope and requirements contract | `REQUIREMENTS.md` |
+| Memory-ordering matrix (REQ-BOOK-007) | `ORDERING.md` |
+| Security policy and reporting | `SECURITY.md` |
+| Coverage notes | `COVERAGE.md` |
+| Change history | `CHANGELOG.md` |
+| Supply-chain audit config | `supply-chain/config.toml` |
